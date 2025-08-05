@@ -1,0 +1,36 @@
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Python cache & compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VSCode / PyCharm / IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment / API keys
+*.env
+*.token
+
+# Logs & temporary files
+*.log
+*.tmp
+*.swp
+
+# Package build / distribution
+build/
+dist/
+*.egg-info/
